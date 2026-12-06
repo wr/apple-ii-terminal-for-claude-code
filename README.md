@@ -181,6 +181,10 @@ Everything else is generated at build time: the font from [unscii](http://viznut
 
 The 8-bit client has its own harness: MAME with an emulated Super Serial Card mapped to a TCP socket, driven by Lua-scripted keystrokes, so the whole boot → dial → session → reply loop runs unattended.
 
+## Get help
+
+Questions? Ask in [Wells Workshop on Discord](https://discord.gg/gACNgfyB7k), where other builders can help too. Found a bug or want a feature? Open an [issue](https://github.com/wr/apple-ii-terminal-for-claude-code/issues).
+
 ## Donate
 
 While this project is free and open source, donations are deeply appreciated, and make ongoing development and support possible. [Donate now](https://www.buymeacoffee.com/wellsworkshop).
